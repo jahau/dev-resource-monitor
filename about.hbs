@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Dev Resource Monitor: third-party licences</title>
+<style>
+  body { font-family: sans-serif; max-width: 860px; margin: 0 auto; padding: 0 1em; }
+  pre { white-space: pre-wrap; background: #f6f6f6; padding: 0.75em; border: 1px solid #ddd; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #222; color: #eee; }
+    pre { background: #2c2c2c; border-color: #444; }
+    a { color: #8cf; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Third-party licences</h1>
+<p>This program includes the Rust crates listed below. Their licences and copyright notices are reproduced here, as their licences require for binary distribution. Where a crate offers a choice of licences, the notice for the licence used is included. The program's own code is under the MIT licence in <code>LICENSE</code>.</p>
+<p>Crates under the Mozilla Public License 2.0 (MPL-2.0) are used unmodified. Their source code is available from crates.io, at the addresses linked below.</p>
+<p>This file is generated with <a href="https://github.com/EmbarkStudios/cargo-about">cargo-about</a> from the project's <code>Cargo.lock</code>, <code>about.toml</code> and <code>about.hbs</code> by <code>scripts/third-party-notices.sh</code>.</p>
+
+<h2>Overview</h2>
+<ul>
+{{#each overview}}
+  <li>{{name}} ({{id}}): {{count}} crates</li>
+{{/each}}
+</ul>
+
+<h2>Licence texts</h2>
+{{#each licenses}}
+<section>
+<h3 id="licence-{{@index}}">{{name}} ({{id}})</h3>
+<p>Used by:</p>
+<ul>
+{{#each used_by}}
+  <li><a href="https://crates.io/crates/{{crate.name}}/{{crate.version}}">{{crate.name}} {{crate.version}}</a></li>
+{{/each}}
+</ul>
+<pre>{{text}}</pre>
+</section>
+{{/each}}
+<!-- npm packages -->
+</main>
+</body>
+</html>
