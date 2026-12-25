@@ -1,0 +1,29 @@
+# cargo-about configuration: third-party licence notices for binary releases.
+# The accepted list matches deny.toml; see docs/license-review.md.
+
+# Only the targets that have release binaries.
+targets = [
+    "x86_64-unknown-linux-gnu",
+    "x86_64-pc-windows-msvc",
+]
+
+# Build scripts' own dependencies (tauri-build, cc, ...) are not linked into the binaries.
+ignore-build-dependencies = true
+ignore-dev-dependencies = true
+
+# This project's own crates (all `publish = false`) are covered by LICENSE.
+private = { ignore = true }
+
+accepted = [
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-3-Clause",
+    "CC0-1.0",
+    "ISC",
+    "MIT",
+    "MIT-0",
+    "MPL-2.0",
+    "Unicode-3.0",
+    "Unlicense",
+    "Zlib",
+]
