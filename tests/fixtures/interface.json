@@ -1,0 +1,113 @@
+{
+  "alerts": [
+    {
+      "ended": null,
+      "id": 1,
+      "kind": "systemCpu",
+      "limit": 30.0,
+      "peak": 40.0,
+      "started": 1700000000000,
+      "workload": null
+    }
+  ],
+  "history": [
+    {
+      "cpuPercent": 40.0,
+      "memoryBytes": 6442450944,
+      "time": 1700000000000
+    }
+  ],
+  "settings": {
+    "alerts": {
+      "notifications": true,
+      "systemCpu": {
+        "enabled": true,
+        "seconds": 60,
+        "value": 90.0
+      },
+      "systemMemory": {
+        "enabled": true,
+        "seconds": 30,
+        "value": 90.0
+      },
+      "workloadCpu": {
+        "enabled": false,
+        "seconds": 120,
+        "value": 50.0
+      },
+      "workloadMemory": {
+        "enabled": true,
+        "seconds": 60,
+        "value": 4.0
+      }
+    },
+    "intervalSeconds": 2,
+    "version": 1
+  },
+  "snapshot": {
+    "gpu": {
+      "devices": [
+        {
+          "memoryTotal": 8589934592,
+          "memoryUsed": null,
+          "name": "Card",
+          "usagePercent": 12.0
+        }
+      ],
+      "status": "available"
+    },
+    "limitedProcesses": 1,
+    "samplingMillis": 7.5,
+    "system": {
+      "cpuPercent": 40.0,
+      "logicalCpus": 8,
+      "memoryTotal": 17179869184,
+      "memoryUsed": 6442450944,
+      "swapTotal": 0,
+      "swapUsed": 0
+    },
+    "time": 1700000000000,
+    "workloads": [
+      {
+        "category": "node",
+        "cpuPercent": 2.5,
+        "id": "Node.js/shop",
+        "memoryBytes": 268435456,
+        "name": "Node.js",
+        "processCount": 1,
+        "processes": [
+          {
+            "cpuPercent": 2.5,
+            "inContainer": false,
+            "limited": false,
+            "memoryBytes": 268435456,
+            "name": "node",
+            "pid": 20,
+            "tool": "vite"
+          }
+        ],
+        "project": "shop"
+      },
+      {
+        "category": "other",
+        "cpuPercent": 2.5,
+        "id": "other",
+        "memoryBytes": 268435456,
+        "name": "Other processes",
+        "processCount": 1,
+        "processes": [
+          {
+            "cpuPercent": 2.5,
+            "inContainer": false,
+            "limited": true,
+            "memoryBytes": 268435456,
+            "name": "service",
+            "pid": 1,
+            "tool": null
+          }
+        ],
+        "project": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+[package]
+name = "dev-resource-monitor"
+description = "Desktop resource monitor for software development workloads"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[[bin]]
+name = "dev-resource-monitor"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2.8", features = [] }
+
+[dependencies]
+dev-resource-core.workspace = true
+serde.workspace = true
+tauri = { version = "2.13", features = [] }
+tauri-plugin-notification = "2.8"
+
+[lints]
+workspace = true
