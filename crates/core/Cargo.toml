@@ -1,0 +1,17 @@
+[package]
+name = "dev-resource-core"
+description = "Collects, groups and records the resource use of development workloads"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sysinfo.workspace = true
+
+[lints]
+workspace = true
