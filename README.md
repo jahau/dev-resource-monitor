@@ -35,8 +35,8 @@ Then open <http://127.0.0.1:1431>.
 
 ## Install
 
-There is no release yet. Every successful [CI run](https://github.com/jahau/dev-resource-monitor/actions/workflows/ci.yml)
-has an artifact named `installers`, with a `SHA256SUMS` file:
+Download the file for your system from the [releases page](https://github.com/jahau/dev-resource-monitor/releases) and
+compare it with `SHA256SUMS`:
 
 | System | File | Notes |
 |---|---|---|
