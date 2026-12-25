@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "The main window may call the app's four commands and listen to its events. It gets no file system, shell, HTTP, process or other plugin permissions.",
+  "windows": ["main"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "allow-start",
+    "allow-history",
+    "allow-save-settings",
+    "allow-clear-ended-alerts"
+  ]
+}
