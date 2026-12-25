@@ -1,6 +1,7 @@
 # Dev Resource Monitor
 
 [![CI](https://github.com/jahau/dev-resource-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/jahau/dev-resource-monitor/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jahau/dev-resource-monitor)](https://github.com/jahau/dev-resource-monitor/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A desktop application for Windows and Linux that shows what your development tools cost in CPU and memory.
