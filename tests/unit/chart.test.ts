@@ -44,6 +44,14 @@ describe("Chart", () => {
     expect(chart.element.querySelectorAll("path.line")).toHaveLength(1);
   });
 
+  it("labels five minutes without skipping one", () => {
+    const chart = new Chart("test");
+    const from = new Date(2026, 4, 4, 14, 25, 40).getTime();
+    chart.update(every(2000, 151, from), { ...options, from, to: from + 300_000 });
+    const labels = [...chart.element.querySelectorAll("text")].map((t) => t.textContent).filter((t) => t.includes(":"));
+    expect(labels).toEqual(["14:25", "14:26", "14:27", "14:28", "14:29", "14:30"]);
+  });
+
   it("reads values with the arrow keys and keeps the place when data arrives", () => {
     const chart = new Chart("test");
     document.body.replaceChildren(chart.element);

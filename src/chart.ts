@@ -93,9 +93,11 @@ export class Chart {
       s("line", { class: "grid", x1: PAD.left, x2: width - PAD.right, y1: y(tick), y2: y(tick) }),
       s("text", { class: "tick", x: PAD.left - 8, y: y(tick) + 4, "text-anchor": "end" }, options.format(tick)),
     ]);
-    const times = [0, 0.25, 0.5, 0.75, 1].map((share, i) => {
-      const time = options.from + share * (options.to - options.from);
-      const anchor = i === 0 ? "start" : i === 4 ? "end" : "middle";
+    // Labels show whole minutes, so five minutes are divided by five and longer times by four.
+    const parts = options.to - options.from === 300_000 ? 5 : 4;
+    const times = Array.from({ length: parts + 1 }, (_, i) => {
+      const time = options.from + (i / parts) * (options.to - options.from);
+      const anchor = i === 0 ? "start" : i === parts ? "end" : "middle";
       return s("text", { class: "tick", x: x(time), y: HEIGHT - 5, "text-anchor": anchor }, clock(time));
     });
     const marks = segments(points).flatMap((segment) => {
