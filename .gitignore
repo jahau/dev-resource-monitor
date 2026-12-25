@@ -1,0 +1,16 @@
+# Build output
+/target/
+/dist/
+/dist-demo/
+/node_modules/
+/src-tauri/gen/
+/notices/
+/release/
+/test-results/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
