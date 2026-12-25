@@ -6,6 +6,8 @@ processes.
 | Computer | Processes | Median | Longest | At one sample every 2 s |
 |---|---|---|---|---|
 | 4 logical CPUs, Ubuntu, in normal use | 188 | 33 ms | 44 ms | 1.7 % of one logical CPU, 0.4 % of the computer |
+| GitHub runner, 4 logical CPUs, Windows | 145 | 8 ms | 13 ms | 0.5 % of one logical CPU, 0.1 % of the computer |
+| GitHub runner, 4 logical CPUs, Ubuntu | 37 | 5 ms | 6 ms | 0.3 % of one logical CPU, 0.1 % of the computer |
 
 Measure your own computer with this command, which takes 15 samples in about half a minute:
 
