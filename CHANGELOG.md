@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Security
+
+- Updated `zbus` and `zvariant`, which send the notifications on Linux, to versions without
+  RUSTSEC-2026-0724, RUSTSEC-2026-0740 and RUSTSEC-2026-0741.
+
 ## [0.1.0] - 2026-12-25
 
 First version.
