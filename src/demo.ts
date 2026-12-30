@@ -142,7 +142,7 @@ export function createDemoBackend(now?: number): Backend {
   const spans: Record<Range, [span: number, step: number]> = { "5m": [300_000, INTERVAL], "1h": [3_600_000, 10_000], "24h": [86_400_000, 300_000] };
 
   return {
-    start: () => Promise.resolve({ version: "0.1.0 (demo with made-up data)", settings: demoSettings(), settingsProblem: null, sample: sample() }),
+    start: () => Promise.resolve({ version: "0.1.1 (demo with made-up data)", settings: demoSettings(), settingsProblem: null, sample: sample() }),
     history: (workload, range) => {
       const [span, step] = spans[range];
       const end = clock();
